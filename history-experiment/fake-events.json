@@ -1,0 +1,4 @@
+[
+  { "username": "fake_viewer_one", "action": "jump", "enabled": false },
+  { "username": "fake_viewer_two", "action": "move", "enabled": false }
+]
